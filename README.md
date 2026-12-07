@@ -59,10 +59,10 @@ README.md                 # Project documentation
 
 ## 🔗 Live Demo
 
-[View GitHub Repository](https://github.com/AakashSingh07/E-commerce)
+[View GitHub Repository](https://github.com/brintosarkar/E-commerce-Website-QuickKart)
 
 ---
 
 ## 📌 Author
 
-Made by [Aakash Singh](https://github.com/AakashSingh07)
+Made by [Brinto Sarker](https://github.com/AakashSingh07)
